@@ -8,7 +8,7 @@
 
 ## 📑 Table of Contents
 1. [📌 Background & Overview](#-background--overview)
-2. [📂 Dataset Description & Data Structure](#-dataset-description--data-structure)
+2. [📂 Data Structure](#-dataset-description--data-structure)
 3. [🧹 Data Cleaning & Transformation](#-data-cleaning--transformation)
 4. [📊 Key Insights & Visualizations](#-key-insights--visualizations)
 5. [🔎 Final Conclusion & Recommendation](#-final-conclusion--recommendation)
@@ -43,13 +43,7 @@ This project analyzes **5.82M U.S. domestic flights in 2015** to find out **what
 
 ---
 
-## 📂 Dataset Description & Data Structure
-
-### 📌 Data Source
-- **Source:** U.S. Department of Transportation, Bureau of Transportation Statistics (BTS), *2015 Flight Delays and Cancellations* (Kaggle)
-- **Size:** ~5.8M flights, 14 airlines, 322 airports
-- **Period:** Jan – Dec 2015
-- **Extra source:** BTS *Master Coordinate* table, used to fix the October airport codes (see [Data Cleaning](#-data-cleaning--transformation))
+## 📂 Data Structure
 
 ### 📊 Data Structure & Relationships
 
